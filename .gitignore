@@ -1,0 +1,59 @@
+# ──────────────────────────────────────────────────────────
+# ApplicationOps Engine — .gitignore
+# ──────────────────────────────────────────────────────────
+
+# Secrets & Environment
+.env
+*.pem
+*.key
+*.p12
+*.jks
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.bak
+
+# Logs
+*.log
+/logs/
+
+# Uploads (local fallback — production uses MinIO/S3)
+uploads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Docker (volumes are ephemeral)
+# Docker Compose volumes are managed by Docker, not git
+
+# Testcontainers
+.testcontainers.properties
+
+# Node (falls später ein Frontend dazukommt)
+node_modules/
+dist/
