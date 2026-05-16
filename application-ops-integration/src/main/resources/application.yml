@@ -1,0 +1,28 @@
+# ApplicationOps Engine — Copyright (c) 2026 Skander Ben Abdelmalak | bentech.app
+# Lizenziert unter AGPLv3. Kommerzielle Lizenzierung: licensing@bentech.app
+
+# ApplicationOps Integration Configuration
+# EventBus + ObjectStorage + Redis — alle optional mit graceful degradation
+
+# Event Bus (NATS JetStream, RabbitMQ, Kafka)
+nats:
+  enabled: false # set to true when NATS is running in compose
+  url: nats://localhost:4222
+  connection-name: application-ops
+
+# Object Storage (S3-compatible: MinIO, AWS S3, Ceph)
+storage:
+  enabled: false # set to true when storage is running
+  s3:
+    endpoint: http://localhost:9000
+    access-key: ${STORAGE_ACCESS_KEY}
+    secret-key: ${STORAGE_SECRET_KEY}
+    bucket: application-ops
+
+# Redis Caching
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6389
+      timeout: 2s
