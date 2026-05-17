@@ -1,0 +1,38 @@
+<!-- ApplicationOps Engine — Copyright (c) 2026 Skander Ben Abdelmalak | bentech.app -->
+<!-- Lizenziert unter AGPLv3. Kommerzielle Lizenzierung: licensing@bentech.app -->
+
+<?xml version="1.0" encoding="UTF-8" ?>
+<configuration>
+  <!--
+    Structured JSON logging with trace context for Grafana Alloy → Loki/Tempo.
+    Every log line carries traceId + spanId (auto-populated by Micrometer Tracing MDC).
+  -->
+
+  <!-- Console (stdout) → Alloy otelcol.receiver.filelog or loki.source.file -->
+  <appender name="CONSOLE_JSON" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+      <includeMdcKeyName>traceId</includeMdcKeyName>
+      <includeMdcKeyName>spanId</includeMdcKeyName>
+      <includeContext>false</includeContext>
+    </encoder>
+  </appender>
+
+  <!-- Plain-text fallback for local dev (activate with -Dspring.profiles.active=dev) -->
+  <springProfile name="dev">
+    <appender name="CONSOLE_PLAIN" class="ch.qos.logback.core.ConsoleAppender">
+      <encoder>
+        <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} traceId=%mdc{traceId:-N/A} spanId=%mdc{spanId:-N/A} - %msg%n</pattern>
+      </encoder>
+    </appender>
+    <root level="INFO">
+      <appender-ref ref="CONSOLE_PLAIN" />
+    </root>
+  </springProfile>
+
+  <!-- Production: JSON only -->
+  <springProfile name="!dev">
+    <root level="INFO">
+      <appender-ref ref="CONSOLE_JSON" />
+    </root>
+  </springProfile>
+</configuration>
