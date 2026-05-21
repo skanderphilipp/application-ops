@@ -1,0 +1,31 @@
+# ApplicationOps Engine — Copyright (c) 2026 Skander Ben Abdelmalak | bentech.app
+# Lizenziert unter AGPLv3. Kommerzielle Lizenzierung: licensing@bentech.app
+
+# MCP Profile — stdio transport, no DB needed
+spring:
+  main:
+    web-application-type: none
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+      - org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.jpa.JpaRepositoriesAutoConfiguration
+      - org.springframework.boot.autoconfigure.flyway.FlywayAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.boot.autoconfigure.mail.MailSenderAutoConfiguration
+  flyway:
+    enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: none
+  ai:
+    openai:
+      api-key: ${MISTRAL_API_KEY}
+      base-url: https://api.mistral.ai
+      chat:
+        enabled: true
+        options:
+          model: mistral-small-latest
+          temperature: 0.3
+      embedding:
+        enabled: false
