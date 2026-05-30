@@ -1,0 +1,17 @@
+{
+  "id": "cv-09-security-engineer",
+  "description": "Security Engineer — tests security-specific skills",
+  "text": "Application Security Engineer with 7 years securing cloud-native applications. Conducted 200+ penetration tests using Burp Suite and OWASP ZAP. Implemented SAST/DAST in CI/CD pipelines with SonarQube and Snyk. Designed zero-trust architecture with HashiCorp Vault for secrets management. Cloud security posture management with Wiz and Prisma Cloud. Compliance: SOC 2 Type II, ISO 27001, GDPR. Incident response with Splunk and CrowdStrike. Threat modeling with STRIDE. Container security with Aqua and Sysdig. IAM design with AWS Cognito, Auth0, and Keycloak. Infrastructure as Code security scanning with Checkov and tfsec.",
+  "expectedSkills": [
+    "burp_suite",
+    "owasp_zap",
+    "sonarqube",
+    "hashicorp_vault",
+    "splunk",
+    "crowdstrike",
+    "aws",
+    "keycloak",
+    "terraform",
+    "docker"
+  ]
+}

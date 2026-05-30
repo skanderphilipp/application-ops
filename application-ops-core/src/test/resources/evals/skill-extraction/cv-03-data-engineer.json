@@ -1,0 +1,19 @@
+{
+  "id": "cv-03-data-engineer",
+  "description": "Senior Data Engineer with Spark and cloud experience",
+  "text": "Lead Data Engineer with 8 years in data platform engineering. Built and scaled ETL pipelines processing 500M+ events daily using Apache Spark and Airflow. Migrated legacy Hadoop clusters to Snowflake with dbt transformations. Implemented data mesh architecture across 6 business domains. Strong Python and SQL skills. Kafka for real-time streaming. Infrastructure on AWS with Terraform and Docker. Led team of 5 data engineers. Experience with Databricks and Delta Lake.",
+  "expectedSkills": [
+    "python",
+    "sql",
+    "apache_spark",
+    "airflow",
+    "snowflake",
+    "dbt",
+    "apache_kafka",
+    "aws",
+    "terraform",
+    "docker",
+    "databricks",
+    "delta_lake"
+  ]
+}

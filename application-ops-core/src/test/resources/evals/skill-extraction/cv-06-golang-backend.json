@@ -1,0 +1,19 @@
+{
+  "id": "cv-06-golang-backend",
+  "description": "Backend Engineer with Go and microservices",
+  "text": "Backend Engineer with 5 years building high-performance services in Go. Designed REST and gRPC APIs serving 10K requests/second. Event-driven architecture with NATS and RabbitMQ. PostgreSQL with query optimization and partitioning. Redis for caching and rate limiting. Deployed on Kubernetes with Helm charts. Monitoring with Prometheus and Grafana dashboards. Developed internal developer platform reducing deployment time by 80%. Experience with Rust for performance-critical components and WebAssembly for edge computing.",
+  "expectedSkills": [
+    "go",
+    "grpc",
+    "nats",
+    "rabbitmq",
+    "postgresql",
+    "redis",
+    "kubernetes",
+    "helm",
+    "prometheus",
+    "grafana",
+    "rust",
+    "webassembly"
+  ]
+}

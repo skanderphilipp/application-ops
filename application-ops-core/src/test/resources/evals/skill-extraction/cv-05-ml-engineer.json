@@ -1,0 +1,19 @@
+{
+  "id": "cv-05-ml-engineer",
+  "description": "ML/AI Engineer with Python and MLOps",
+  "text": "Machine Learning Engineer specialized in NLP and computer vision. Built production ML pipelines serving 10M+ predictions daily. Core stack: Python, PyTorch, and HuggingFace Transformers. MLOps with MLflow, Kubeflow, and Weights & Biases. Feature stores with Feast. Model serving via Triton Inference Server and FastAPI. Data processing with Pandas and Polars. Cloud infrastructure on GCP with Vertex AI. Experience with LangChain and RAG architectures for LLM applications. Vector databases: Pinecone and Weaviate.",
+  "expectedSkills": [
+    "python",
+    "pytorch",
+    "huggingface",
+    "mlflow",
+    "kubeflow",
+    "triton_inference_server",
+    "fastapi",
+    "langchain",
+    "rag",
+    "pinecone",
+    "gcp",
+    "pandas"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cv-04-devops-platform",
+  "description": "DevOps/Platform Engineer with Kubernetes and observability",
+  "text": "Platform Engineer with 6 years of experience in cloud-native infrastructure. Built and operated Kubernetes clusters (EKS, GKE) for 200+ microservices. Implemented GitOps workflows with ArgoCD and Flux. Designed observability stack: Prometheus, Grafana, OpenTelemetry, and Loki. CI/CD pipelines in GitHub Actions and Jenkins. Infrastructure as Code with Terraform and Pulumi. Service mesh with Istio. Security scanning with Trivy and Falco. Scripting in Go and Python for automation.",
+  "expectedSkills": [
+    "kubernetes",
+    "terraform",
+    "prometheus",
+    "grafana",
+    "opentelemetry",
+    "argo_cd",
+    "github_actions",
+    "jenkins",
+    "go",
+    "python",
+    "istio",
+    "docker"
+  ]
+}

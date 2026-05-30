@@ -1,0 +1,6 @@
+{
+  "id": "cv-10-nocode-buzzwords",
+  "description": "Profile full of buzzwords — tests that AI doesn't hallucinate non-existent skills",
+  "text": "Digital transformation leader passionate about innovation and disruption. Agile mindset with growth hacking capabilities. Design thinking practitioner. Expert in stakeholder management and C-level communication. Future-ready strategist with hands-on mentality. Digital native with 360-degree view. Strong synergies between business and IT. Thought leader in new work and remote collaboration.",
+  "expectedSkills": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cv-02-frontend-react",
+  "description": "Mid-level Frontend Developer with React focus",
+  "text": "Frontend Developer with 4 years of experience building modern web applications. Primary stack: React, TypeScript, and Next.js. Strong CSS skills with Tailwind and CSS Modules. Experience with unit testing using Jest and React Testing Library. Design system implementation in Figma and Storybook. Built accessible UIs following WCAG 2.1 standards. Worked on e-commerce platforms with 1M+ monthly users. Familiar with GraphQL and REST API integration.",
+  "expectedSkills": [
+    "react",
+    "typescript",
+    "nextjs",
+    "css",
+    "tailwind",
+    "jest",
+    "storybook",
+    "figma",
+    "graphql",
+    "rest_api"
+  ]
+}

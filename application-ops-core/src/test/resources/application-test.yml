@@ -1,0 +1,11 @@
+# ApplicationOps Engine — Copyright (c) 2026 Skander Ben Abdelmalak | bentech.app
+# Lizenziert unter AGPLv3. Kommerzielle Lizenzierung: licensing@bentech.app
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration

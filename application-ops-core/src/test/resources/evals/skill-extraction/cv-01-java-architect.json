@@ -1,0 +1,19 @@
+{
+  "id": "cv-01-java-architect",
+  "description": "Senior Java/Spring Architect with cloud experience",
+  "text": "Senior Software Architect with 12 years of experience building enterprise platforms. Deep expertise in Java, Spring Boot, and microservices architecture. Led Kubernetes migrations on AWS and Azure. Designed event-driven systems using Apache Kafka. Strong background in Domain-Driven Design and Clean Architecture. Experienced with PostgreSQL, Elasticsearch, and Redis. CI/CD with GitLab and Terraform for infrastructure as code. Certified AWS Solutions Architect and CKAD.",
+  "expectedSkills": [
+    "java",
+    "spring_boot",
+    "microservices",
+    "kubernetes",
+    "aws",
+    "azure",
+    "apache_kafka",
+    "domain_driven_design",
+    "postgresql",
+    "elasticsearch",
+    "redis",
+    "terraform"
+  ]
+}

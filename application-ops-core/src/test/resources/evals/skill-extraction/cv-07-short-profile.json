@@ -1,0 +1,10 @@
+{
+  "id": "cv-07-short-profile",
+  "description": "Short profile with minimal skills — tests extraction on sparse data",
+  "text": "Full-stack developer. JavaScript, Node.js, MongoDB. 3 years experience.",
+  "expectedSkills": [
+    "javascript",
+    "nodejs",
+    "mongodb"
+  ]
+}

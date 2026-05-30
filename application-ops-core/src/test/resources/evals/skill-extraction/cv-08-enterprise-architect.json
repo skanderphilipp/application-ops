@@ -1,0 +1,16 @@
+{
+  "id": "cv-08-enterprise-architect",
+  "description": "Enterprise Architect with SAP and TOGAF — tests domain-specific skills",
+  "text": "Enterprise Architect with 15 years in large-scale transformation programs. TOGAF 9 and ArchiMate certified. Led SAP S/4HANA migration for a DAX-40 company. Designed integration architecture with SAP PI/PO and MuleSoft Anypoint Platform. Architected API management strategy with Apigee. Master data management with Informatica MDM. Data governance and lineage with Collibra. Cloud strategy: hybrid AWS/Azure with VMware Tanzu. ArchiMate modeling in BiZZdesign. Experience with ARIS for business process modeling.",
+  "expectedSkills": [
+    "togaf",
+    "archimate",
+    "sap",
+    "mulesoft",
+    "apigee",
+    "aws",
+    "azure",
+    "informatica",
+    "collibra"
+  ]
+}
