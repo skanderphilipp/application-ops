@@ -1,0 +1,70 @@
+# ApplicationOps Engine — Copyright (c) 2026 Skander Ben Abdelmalak | bentech.app
+# Lizenziert unter AGPLv3. Kommerzielle Lizenzierung: licensing@bentech.app
+
+# ──────────────────────────────────────────────────────────
+# ApplicationOps — Production Profile
+# Activated via: SPRING_PROFILES_ACTIVE=prod
+# ──────────────────────────────────────────────────────────
+
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  ai:
+    openai:
+      api-key: ${MISTRAL_API_KEY}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,prometheus
+  tracing:
+    sampling:
+      probability: 0.1  # 10% sampling in production
+  metrics:
+    tags:
+      application: ${spring.application.name}
+      environment: production
+
+otel:
+  service:
+    name: ${spring.application.name}
+  exporter:
+    otlp:
+      endpoint: ${OTEL_EXPORTER_OTLP_ENDPOINT}
+      protocol: http/protobuf
+  logs:
+    exporter: none
+
+nats:
+  enabled: true
+  url: ${NATS_URL}
+
+app:
+  storage:
+    s3:
+      enabled: true
+      endpoint: ${STORAGE_ENDPOINT}
+      access-key: ${STORAGE_ACCESS_KEY}
+      secret-key: ${STORAGE_SECRET_KEY}
+      bucket: ${STORAGE_BUCKET:application-ops}
+
+# HikariCP production pool sizing
+spring.datasource.hikari:
+  maximum-pool-size: 20
+  minimum-idle: 5
+  connection-timeout: 10000
+  idle-timeout: 300000
+  max-lifetime: 600000
+  leak-detection-threshold: 30000
