@@ -1,0 +1,17 @@
+[project]
+name = "docling-worker"
+version = "0.1.0"
+description = "Docling NATS Worker — PDF/DOCX → Markdown extraction via Docling"
+requires-python = ">=3.11"
+dependencies = [
+    "nats-py>=0.8.0",
+    "docling>=2.0.0",
+    "minio>=7.2.0",
+    "python-dotenv>=1.0.0",
+    # MPS workaround for macOS ARM: pin transformers<5.9.0
+    # Remove once docling ships commit 5b27d97 (pin in pyproject.toml)
+    "transformers>=4.42.0,<5.9.0",
+]
+
+[tool.uv]
+dev-dependencies = []
